@@ -138,9 +138,3 @@ The Zybo application supports both **onboard hardware pushbuttons** (`BTN0`–`B
 * **FFT Resolution:** $N = 1024\text{ points}$ ($\Delta f \approx 46.875\text{ Hz/bin}$), Hanning windowed
 * **Frequency Range:** $30\text{ Hz}$ to $16,000\text{ Hz}$ mapped across $32$ logarithmic bands
 * **Network Protocol:** Uncompressed UDP datagrams (`32 bytes` per frame @ ~23.4 FPS, `< 6 kbps` bandwidth)
-
----
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
